@@ -5,20 +5,35 @@ Cải tiến kỹ thuật mới đón đầu nhu cầu sử dụng của ngườ
 **Thông tin sản phẩm Loa karaoke di động cao cấp Feiyang A198**
 
 Model : Feiyang A198
+
 Công suất loa : 800W
+
 Loa Bass : 5 tấc
+
 EQ điều chỉnh : 7 kênh 
+
 Micro : hai micro ko dây cao cấp
+
 Remote : với
+
 Đọc USB/ SD : có
+
 Cổng Bluetooth : mang
+
 Kết nối loa ngoài : có
+
 Pin dùng : 8 giờ
+
 Sạc loa : 10 giờ
+
 Nguồn sạc loa : 220V
+
 Hỗ trợ 4 LINE IN cho nhạc cụ : sở hữu
+
 Jack 6.5mm : Jack cắm micro và guitar
+
 Khoảng cách thức Bluetooth : 8 – 10 m
+
 Bảo hành loa : 12 tháng (lỗi kỹ thuật)
 
 ![](https://2.bp.blogspot.com/-GGwN9Rv7280/WGCHBi0E6dI/AAAAAAAAAuU/hSKrpILh2A4Z6EzeHy-UZY4Va42wh3fIwCEw/s640/Loa-vali-keo-di-dong-hat-karaoke-feiyang-a198-hcm%2B%25281%2529.jpg)
